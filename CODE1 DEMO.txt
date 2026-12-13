@@ -1,0 +1,441 @@
+campaignTrail_temp.election_json = [
+    {
+        "model": "campaign_trail.election",
+        "pk": 6767,
+        "fields": {
+            "year": 1964,
+            "display_year": "1964 United Valley",
+            "summary": "<p>\n\nFor the first time in over a hundred years, the country of nearly 100 million, now known as the United Valley is in a hopeful, optimistic state.\nHaving properly existed since 1959 under the soon-to-be Democratic rule of Mary Elizabeth, a direct descendant of the Elizabeth Royal House who previously held recognized control.\n<p>\n<b>This is the STUPID demo, because of that Only Elizabeth/Patrick are playable. \n",
+            "site_description": "",
+            "image_url": "https://i.imgur.com/MZWGQWP.png",
+            "winning_electoral_vote_number": 324,
+            "advisor_url": "https://i.imgur.com/A0qNzwH.png",
+            "recommended_reading": "credit to strawberrymaster for making the mod tool that made this possible and in turn, prevented me from shaving my head bald in anger",
+            "recommended_reading_enabled": true,
+            "has_visits": 1,
+            "no_electoral_majority_image": "../static/images/2012-no-majority.jpg"
+        }
+    }
+];
+
+campaignTrail_temp.temp_election_list = [
+    {
+        "id": 6767,
+        "year": 1964,
+        "is_premium": 0,
+        "display_year": "1964 United Valley"
+    }
+];
+
+RecReading = true;
+
+campaignTrail_temp.credits = "Sauceburgers";
+
+campaignTrail_temp.global_parameter_json = [
+    {
+        "model": "campaign_trail.global_parameter",
+        "pk": 1,
+        "fields": {
+            "vote_variable": 1.125,
+            "max_swing": 0.12,
+            "start_point": 0.94,
+            "candidate_issue_weight": 10,
+            "running_mate_issue_weight": 2,
+            "issue_stance_1_max": -0.71,
+            "issue_stance_2_max": -0.3,
+            "issue_stance_3_max": -0.125,
+            "issue_stance_4_max": 0.125,
+            "issue_stance_5_max": 0.3,
+            "issue_stance_6_max": 0.71,
+            "global_variance": 0.01,
+            "state_variance": 0.005,
+            "question_count": 27,
+            "default_map_color_hex": "#C9C9C9",
+            "no_state_map_color_hex": "#999999"
+        }
+    }
+];
+
+campaignTrail_temp.candidate_json = [
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1337,
+        "fields": {
+            "first_name": "Mary",
+            "last_name": "Elizabeth",
+            "election": 6767,
+            "party": "Independent",
+            "state": "Victoria",
+            "priority": 1,
+            "description": "<p> \nMary Gothenburg Elizabeth, the grim, withdrawn, and macabre so called leader Is the current and fairly successful Premier. In her young adult career, she took a job as a mortician. By the time she turned 29, she had become the head of the largest end-of-life arrangement company in Victoria, and among the most prominent in the rest of the country, ironic, isn't it?\n<p> \nA devoted practicer of Social Democracy, the right for women to choose, and a very socially liberal person, Elizabeth of course has her own devout supporters and opponents she has to contend with during this campaign.\n</p>\nThis time around, Premier Elizabeth is dedicated to not repeating the same mistakes that first buried the country altogether, and has fast tracked democratic elections in the mid 1960s.",
+            "color_hex": "#6f2b71",
+            "secondary_color_hex": "#c0c0c0",
+            "is_active": 1,
+            "image_url": "https://i.imgur.com/bdFeidJ.png",
+            "electoral_victory_message": "MARY ELIZABETH WINS, SHOULDNT SHOW THOUGH, CUSTOM ENDING SHOULD'VE TOOK CARE OF THIS SHIT, CLEARLY THEY DIDN'T. TEXT THIS NUMBER (MYPHONENUMBER) WITH THE WORDS \"JULES, YOUR MOD IS BROKEN\"",
+            "electoral_loss_message": "MARY ELIZABETH LOSES, SHOULDNT SHOW THOUGH, CUSTOM ENDING SHOULD'VE TOOK CARE OF THIS SHIT, CLEARLY THEY DIDN'T. TEXT THIS NUMBER (MYPHONENUMBER) WITH THE WORDS \"JULES, YOUR MOD IS BROKEN\"",
+            "no_electoral_majority_message": "MARY ELIZABETH TIES, SHOULDNT SHOW THOUGH, CUSTOM ENDING SHOULD'VE TOOK CARE OF THIS SHIT, CLEARLY THEY DIDN'T. TEXT THIS NUMBER (MYPHONENUMBER) WITH THE WORDS \"JULES, YOUR MOD IS BROKEN",
+            "description_as_running_mate": "",
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1002,
+        "fields": {
+            "first_name": "Matthieu",
+            "last_name": "Patrick",
+            "election": 6767,
+            "party": "Democratic",
+            "state": "Victoria",
+            "priority": 1,
+            "description": "<p>Put description here</p>",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://i.imgur.com/bH6vvUK.png",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": "Matthieu Patrick, your current First Secretary and friend. \n</p>\nNow, he is much like you, though his time as the founder and leading instructor for computer science at Pennington University makes him comfortable doing a lot of the talking.\n</p>\nAlthough Patrick didn't have much going for him at the start of the term, he has done relatively good work for the country even despite his young age and inexperience. You both share a home state, which does little good, but his focus on emerging STEM and high education will help you, although combined with the fact that Patrick does seem increasingly weary about his position, maybe it's just a bit too early....",
+            "candidate_score": 1,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1338,
+        "fields": {
+            "first_name": "Stuart",
+            "last_name": "Jirk-Kaufman",
+            "election": 6767,
+            "party": "Republican",
+            "state": "Luvenia",
+            "priority": 1,
+            "description": "\nStuart Jirk-Kaufman, the direct relatives of some very powerful feudal lords of the past Not-Even-50-Years-Ago, notable for his very unfortunate surname in hindsight, and for his pretty decent charisma\n<p> \nBorn and raised into relative wealth and comfort, He later inherited the family's assets and has, to his credit, made the most of them.\n<p> \nStuart has taken advantage of the newly held 1965 elections to put his own bid in, and won the republican nomination. He describes himself as the safe, moderate option. But the question is, Is the country ready for him to turn the country in a center-right, capitalistic nation? Even after everything his opponent has done?\n\n ",
+            "color_hex": "#ff0000",
+            "secondary_color_hex": "#ff0000",
+            "is_active": 0,
+            "image_url": "https://i.imgur.com/BiQ75wa.png",
+            "electoral_victory_message": "bro how",
+            "electoral_loss_message": "unfortunately, the Incumbent Mary Elizabeth has won and will become the first two-term premier",
+            "no_electoral_majority_message": "Majority?",
+            "description_as_running_mate": null,
+            "candidate_score": 0.9,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1004,
+        "fields": {
+            "first_name": "Merey",
+            "last_name": "Ahmetov",
+            "election": 6767,
+            "party": "Republican",
+            "state": "Altay",
+            "priority": 1,
+            "description": "Running mate description here.",
+            "color_hex": "#ff0000",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://i.imgur.com/xNuvUaG.png",
+            "electoral_victory_message": "Winner!",
+            "electoral_loss_message": "Loser!",
+            "no_electoral_majority_message": "Majority?",
+            "description_as_running_mate": "DO NOT PLAY WITH THIS ONE - THIS ISN'T CODED IN, STOPPPPPPP\n<p>\nMerey Ahmetov, your current defense minister and respectable bipartisan. He is much more pragmatic than he is idealist. \n</p>\nAhmetov may be a republican, but he can be quite the hard-ass, and has a personal vendetta against your opponent, Jirk-Kaufman and will attack him at any chance he can get, regardless if it's a good idea.\nDon't forget he is from a conservative state, which may win over more conservative voters if utilized correctly.\n</p>\nHis main territory is foreign policy and will be exceptionally picky about his interventionist ideas, and would very much rather it stay that way, he does not care about much else otherwise.\nAlso keep in mind that choosing him could mean offending your current First Secretary, Matthieu Patrick, although you have a gut feeling that he would actually prefer being replaced...",
+            "candidate_score": 0.9,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1005,
+        "fields": {
+            "first_name": "Colleen",
+            "last_name": "Thornton",
+            "election": 6767,
+            "party": "Independent",
+            "state": "Ursine Republic",
+            "priority": 1,
+            "description": "Running mate description here.",
+            "color_hex": "#c0c0c0",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://i.imgur.com/9HUcHVA.png",
+            "electoral_victory_message": "Winner!",
+            "electoral_loss_message": "Loser!",
+            "no_electoral_majority_message": "Majority?",
+            "description_as_running_mate": "DO NOT PLAY WITH THIS ONE - THIS ISN'T CODED IN, STOPPPPPPP\n<p>\nColleen Thornton, a former diplomat from the last post-collapse government predating your rise to power, is a longtime mentor of yours. Thornton is the one who helped make you the woman you are today. The old lady may be in her 70's but her resilience is as if she was still 30. Thorton would be proud to serve as First Secretary at your choosing.\n</p>\n Her jack-of-all-trades experience will help you in many ways, but not extensively. \nThornton is also well respected across the nation for her work by both sides.\n</p>\nAlso keep in mind that choosing her could mean offending your current First Secretary, Matthieu Patrick, although you have a gut feeling that he would actually prefer being replaced...",
+            "candidate_score": 1.1,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1006,
+        "fields": {
+            "first_name": "Esther",
+            "last_name": "Hazel",
+            "election": 6767,
+            "party": "Republican",
+            "state": "Victoria",
+            "priority": 1,
+            "description": "Running mate description here.",
+            "color_hex": "#ff0000",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://i.imgur.com/qYWRYPv.png",
+            "electoral_victory_message": "Winner!",
+            "electoral_loss_message": "Loser!",
+            "no_electoral_majority_message": "Majority?",
+            "description_as_running_mate": "Esther Hazel, a fellow upper-class corporate shark, she is known for being the founder, chairwoman, and current CEO of a fairly large agricultural and consumer food company. \n<p> \nRelatively powerful, wealthy, and supportive of most of your views, Hazel is a no-brainer for First Secretary unless you have something else in mind.\nNot to mention, Hazel has a more liberal stance on social issues which should make the ticket more favorable in the eyes of the progressive majority.\n<p> \nDo keep in mind that she will expect you to keep low regulations related to agriculture and will support any healthcare related policy as long as it doesn't interfere with her bottom line, as morally questionable as that may be...",
+            "candidate_score": 1.1,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1007,
+        "fields": {
+            "first_name": "Darren",
+            "last_name": "Yamazaki",
+            "election": 6767,
+            "party": "Libertarian",
+            "state": "Caraway",
+            "priority": 1,
+            "description": "Running mate description here.",
+            "color_hex": "#ffff00",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://i.imgur.com/itMJEp4.png",
+            "electoral_victory_message": "Winner!",
+            "electoral_loss_message": "Loser!",
+            "no_electoral_majority_message": "Majority?",
+            "description_as_running_mate": "Darren Yamazaki is not very well known among the political sphere of the United Valley, However, he does have a great reputation as an activist for free markets and less government interference.\n<p> Picking him for First Secretary would mean working mainly for the autonomy of the people, and while that alone won't be a great choice, it could get you some significant backing from more passionate critics of the Elizabeth Premiership",
+            "candidate_score": 0.8,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1339,
+        "fields": {
+            "first_name": "Mischa",
+            "last_name": "Rebane",
+            "election": 6767,
+            "party": "Democratic",
+            "state": "East Loris Islands",
+            "priority": 1,
+            "description": "\nMischa Rebane is a union activist and is mainly known for her mayorship of the small city of Kozara. Relatively small fry, but so is the Republican candidate, at least... he used to be.\n<p>\nDespite winning the democratic nomination, Mischa Rebane is in practice, a dark horse third party compared to her far more mainstream opponent: The Independent Mary Elizabeth. However, Rebane could have one trick up her sleeve, but it could prove disastrous if the conditions aren't completely and utterly perfect.",
+            "color_hex": "#0080ff",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://i.imgur.com/JJfNM5W.png",
+            "electoral_victory_message": "Winner!",
+            "electoral_loss_message": "Loser!",
+            "no_electoral_majority_message": "Majority?",
+            "description_as_running_mate": null,
+            "candidate_score": 0.3,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1340,
+        "fields": {
+            "first_name": "Lisa",
+            "last_name": "Seydoux",
+            "election": 6767,
+            "party": "Democratic",
+            "state": "Ursine Republic",
+            "priority": 1,
+            "description": "Running mate description here.",
+            "color_hex": "#0080ff",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://cdn.discordapp.com/attachments/1412819828837974129/1579759662209826886/just-created-a-new-character-what-the-fuck-should-we-call-it-v0-jlad65qc046e1.png?ex=6b190155&is=6b17afd5&hm=d5b885ca92f0397e2b664ee7c0e3eb23db92c117dbed6e1b7161152edda3d321",
+            "electoral_victory_message": "Winner!",
+            "electoral_loss_message": "Loser!",
+            "no_electoral_majority_message": "Majority?",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": true
+        }
+    }
+];
+
+campaignTrail_temp.running_mate_json = [
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 500,
+        "fields": {
+            "candidate": 1337,
+            "running_mate": 1002
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 501,
+        "fields": {
+            "candidate": 1337,
+            "running_mate": 1004
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 502,
+        "fields": {
+            "candidate": 1337,
+            "running_mate": 1005
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 503,
+        "fields": {
+            "candidate": 1338,
+            "running_mate": 1006
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 504,
+        "fields": {
+            "candidate": 1338,
+            "running_mate": 1007
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 505,
+        "fields": {
+            "candidate": 1339,
+            "running_mate": 1340
+        }
+    }
+];
+
+campaignTrail_temp.opponents_default_json = [
+    {
+        "election": 6767,
+        "candidates": [
+            1337,
+            1338,
+            1339
+        ]
+    }
+];
+
+campaignTrail_temp.opponents_weighted_json = [
+    {
+        "election": 6767,
+        "candidates": [
+            1337,
+            1338,
+            1339
+        ]
+    }
+];
+
+campaignTrail_temp.modBoxTheme = {
+    "header_color": "#0f172a",
+    "header_text_color": "#ffffff",
+    "header_image_url": "https://i.imgur.com/NwSukkj.jpeg",
+    "description_background_color": "#ffffff",
+    "description_text_color": "#111827",
+    "main_color": "#800000",
+    "secondary_color": "#004080",
+    "ui_text_color": "#ffffff"
+};
+
+jet_data = {
+    "headerColor": "#700016",
+    "headerTextColor": "#ffffff",
+    "windowColor": "#004777",
+    "containerColor": "#252729",
+    "innerWindowColor": "#454545",
+    "innerWindowTextColor": "#000000",
+    "descriptionWindowColor": "#c8c8c8",
+    "descriptionWindowTextColor": "#000000",
+    "startButtonColor": "#7c0505",
+    "bannerImageUrl": "https://i.imgur.com/h7h2Qdd.jpeg",
+    "backgroundImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Boston_skyline_1960s%2C_including_Custom_House_Tower_and_State_Street_Bank_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "gameTitle": "SAUCINA'S CAMPAIGN TRAIL",
+    "customQuote": "\" ...What will become of you?\"",
+    "quoteTextColor": "#ffffff",
+    "endingTextColor": "#000000",
+    "modBoxTheme": {
+        "header_color": "#0f172a",
+        "header_text_color": "#ffffff",
+        "header_image_url": "https://i.imgur.com/NwSukkj.jpeg",
+        "header_text_shadow": "",
+        "header_font": "",
+        "header_margin": "",
+        "description_background_color": "#ffffff",
+        "description_text_color": "#111827",
+        "main_color": "#800000",
+        "secondary_color": "#004080",
+        "secondary_hover_color": "",
+        "scrollbar_color": "",
+        "scrollbar_width": "",
+        "image_border": "",
+        "election_image_display": "",
+        "ui_text_color": "#ffffff"
+    }
+};
+
+//#startcode
+function applyTheme(theme) {
+    const gameHeader = document.querySelector(".game_header");
+    if (gameHeader && theme.coloring_title) {
+        gameHeader.style.backgroundColor = theme.coloring_title;
+    }
+
+    const gameWindow = document.getElementById("game_window");
+    if (gameWindow && theme.coloring_window) {
+        gameWindow.style.backgroundColor = theme.coloring_window;
+    }
+
+    const container = document.querySelector(".container");
+    if (container && theme.coloring_container) {
+        container.style.backgroundColor = theme.coloring_container;
+    }
+
+    const headerImg = document.getElementById("header");
+    if (headerImg && theme.header_image) {
+        headerImg.src = theme.header_image;
+    }
+
+    if (theme.body_background) {
+        document.body.style.backgroundImage = `url("${theme.body_background}")`;
+        document.body.style.backgroundSize = "cover";
+        document.body.style.backgroundAttachment = "fixed";
+    }
+
+    const style = document.createElement("style");
+    style.textContent = `
+      #results_container { color: #000000; }
+      #wittyquote { color: #ffffff; }
+      .game_header h2 { color: #ffffff; }
+      .inner_window_w_desc { background-color: #454545 !important; color: #000000; }
+      .inner_window_front, .person_description_window, .election_description_window, .description_window_small { background-color: #c8c8c8 !important; color: #000000; }
+      .campaign_trail_start_emphasis { background-color: #7c0505 !important; }
+    `;
+    document.head.appendChild(style);
+}
+
+corrr = "\n              <h2>SAUCINA'S CAMPAIGN TRAIL</h2><font id=\"wittyquote\" size=\"4\"><em>\" ...What will become of you?\"</em></font>\n            ";
+
+const theme = nct_stuff.themes[nct_stuff.selectedTheme];
+
+// define / override theme values
+theme.coloring_title     = "#700016";
+theme.coloring_window    = "#004777";
+theme.coloring_container = "#252729";
+theme.header_image = "https://i.imgur.com/h7h2Qdd.jpeg";
+theme.body_background = "https://upload.wikimedia.org/wikipedia/commons/5/52/Boston_skyline_1960s%2C_including_Custom_House_Tower_and_State_Street_Bank_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original";
+
+applyTheme(theme);
+//#endcode
